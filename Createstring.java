@@ -1,0 +1,12 @@
+import java.util.Scanner;
+
+public class Createstring {
+      public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String str = sc.nextLine();
+        String b = sc.nextLine();
+        System.out.println(str.length() + " " + b.length());
+        System.out.println(str + " " + b);
+
+}
+}
