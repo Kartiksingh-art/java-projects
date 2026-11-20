@@ -6,7 +6,7 @@ public class rev_pattern {
         int t = sc.nextInt();
         for(int i = 0; i<t;i++){
             String b = sc.next();
-            if (b.contains("101") && b.contains("010")){
+            if (b.contains("101") || b.contains("010")){
                 System.out.println("Good");
             }else{
                 System.out.println("Bad");
