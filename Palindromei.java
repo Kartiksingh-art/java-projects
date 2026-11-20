@@ -4,8 +4,22 @@ public class Palindromei {
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         String str = sc.next();
-        for(int i =0;i<str.length();i++){
-            
+        int left = 0;
+        int right = str.length()-1;
+        boolean ans = true;
+        while(left<right){
+            if(str.charAt(left) != str.charAt(right)){
+                ans = false;
+                break;
+            }
+            left++;
+            right++;
         }
+        if (ans) {
+            System.out.println("Yes");
+        }else{
+            System.out.println("No");
+        }
+
     }
 }
