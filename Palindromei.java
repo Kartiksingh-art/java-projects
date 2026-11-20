@@ -4,7 +4,7 @@ public class Palindromei {
         Scanner sc = new Scanner(System.in);
         String str = sc.next();
         int left = 0;
-        int right = str.length()-1;
+        int right = str.length() - 1;
         boolean ans = true;
         while(left<right){
             if(str.charAt(left) != str.charAt(right)){
@@ -12,7 +12,7 @@ public class Palindromei {
                 break;
             }
             left++;
-            right++;
+            right--;
         }
         if (ans) {
             System.out.println("Yes");
