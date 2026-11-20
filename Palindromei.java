@@ -15,9 +15,9 @@ public class Palindromei {
             right--;
         }
         if (ans) {
-            System.out.println("Yes");
+            System.out.println("YES");
         }else{
-            System.out.println("No");
+            System.out.println("NO");
         }
 
     }
