@@ -3,9 +3,9 @@ import java.util.Scanner;
 public class AliBaba {
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
-        int a = sc.nextInt();
-        int b = sc.nextInt();
-        int c = sc.nextInt();
+        Long a = sc.nextLong();
+        long b = sc.nextLong();
+        long c = sc.nextLong();
         long d = sc.nextLong();
         if(a+b+c==d){
             System.out.println("YES");
