@@ -8,7 +8,6 @@ public class countlist {
         for(int i =0;i<str.length();i++){
             char ch = str.charAt(i);
             freq[ch - 'a']++;
-
         }
         for(int i = 0;i<26;i++){
             if(freq[i]>0){
