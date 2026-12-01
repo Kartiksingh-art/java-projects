@@ -61,8 +61,12 @@ public class StringFunctions {
             else if(a.equals("push_back")){
                 char x = sc.next().charAt(0);
                 s = s + x;
+            }
+            else if (a.equals("print")){
+                int m = sc.nextInt();
+                System.out.print(s.charAt(m));
+            }
 
-        
         }
         
         
