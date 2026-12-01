@@ -18,7 +18,7 @@ public class StringFunctions {
             else if(a.equals("front")){
                 System.out.println(s.charAt(0));
             }
-            else if(a.equals("reverse")){
+            else if(a.equals("sort")){
                 int left = sc.nextInt();
                 int right = sc.nextInt();
                 if(left>right){
@@ -30,7 +30,7 @@ public class StringFunctions {
                 Arrays.sort(arr,left-1,right);
                 s = new String(arr);
             }
-            else if(a.equals("sort")){
+            else if(a.equals("reverse")){
                 int left = sc.nextInt();
                 int right = sc.nextInt();
                 if(left>right){
@@ -45,6 +45,7 @@ public class StringFunctions {
                     arr[j] = temp;
                 }
                 s = new String(arr);
+                
         }
         
         
