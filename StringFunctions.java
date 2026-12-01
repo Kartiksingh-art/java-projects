@@ -11,8 +11,15 @@ public class StringFunctions {
             if(a.equals("pop_back")){
                 s = s.substring(0,s.length()-1);
             }
-            else if(a.equals("back ")){
-                System.out.println(s.charAt(t));
+            else if(a.equals("back")){
+                System.out.println(s.charAt(s.length()-1));
+            }
+            else if(a.equals("front")){
+                System.out.println(s.charAt(0));
+            }
+            else if(a.equals("sort")){
+                System.out.println();
+                
             }
         }
         
