@@ -64,8 +64,7 @@ public class StringFunctions {
             }
             else if (a.equals("print")){
                 int m = sc.nextInt();
-                System.out.print(s.charAt(m));
-            }
+            }System.out.print(s.charAt(m));
 
         }
         
