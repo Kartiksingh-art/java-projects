@@ -46,6 +46,8 @@ public class StringFunctions {
                     char temp = arr[l];
                     arr[l] = arr[r];
                     arr[r] = temp;
+                    l++;
+                    r--;
                 }
                 s = new String(arr);
             }
