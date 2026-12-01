@@ -18,7 +18,16 @@ public class StringFunctions {
                 System.out.println(s.charAt(0));
             }
             else if(a.equals("sort")){
-                System.out.println();
+                int left = sc.nextInt();
+                int right = sc.nextInt();
+                if(left>right){
+                    int temp =left;
+                    left = right;
+                    right=temp;
+                }
+                char[] arr = s.toCharArray();
+                Arrays.sort(arr,fromindex:left-1,right);
+                s = new String(arr);
                 
             }
         }
