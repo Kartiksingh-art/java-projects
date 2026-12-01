@@ -1,4 +1,5 @@
 import java.util.Scanner;
+import java.util.Arrays;
 
 public class StringFunctions {
     public static void main(String[] args){
@@ -26,7 +27,7 @@ public class StringFunctions {
                     right=temp;
                 }
                 char[] arr = s.toCharArray();
-                Arrays.sort(arr,fromindex:left-1,right);
+                Arrays.sort(arr,left-1,right);
                 s = new String(arr);
                 
             }
