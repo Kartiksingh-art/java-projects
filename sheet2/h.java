@@ -6,7 +6,7 @@ public class h{
         int n =sc.nextInt();
         boolean prime=true;
         if(n<2){
-            prime=false;
+            System.out.println("No");
         }
         else{
             for(int i=2;i<=n;i++){
@@ -25,7 +25,3 @@ public class h{
     }
 }
 
-
-
-
-       
