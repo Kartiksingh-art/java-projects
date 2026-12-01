@@ -4,7 +4,15 @@ public class StringFunctions {
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         int t = sc.nextInt();
-        String[] a = new String[t];
+        int q = sc.nextInt();
+        String s = sc.next();
+        while(q-->0){
+            String a = sc.next();
+            if(a.equals("pop_back")){
+                s= s.substring(0,s.lenght()-1);
+            }
+        }
+        
         
     }
 }
