@@ -7,9 +7,9 @@ public class SubsequenceString {
         String b = s.substring(0, s.length());
         if(s.equals(b)){
             System.out.print("YES");
-        }else{
-             System.out.print("NO");
-
+        } else {
+            System.out.print("NO");
         }
+        sc.close();
     }
 }
