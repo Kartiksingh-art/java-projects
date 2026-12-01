@@ -5,5 +5,11 @@ public class SubsequenceString {
         Scanner sc = new Scanner(System.in);
         String s = sc.next();
         String b = s.substring(0, s.length());
+        if(s==b){
+            System.out.print("YES");
+        }else{
+             System.out.print("NO");
+
+        }
     }
 }
