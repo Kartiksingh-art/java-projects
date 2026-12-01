@@ -57,10 +57,11 @@ public class StringFunctions {
                     right=temp;
                 }
                 System.out.println(s.substring(left-1, right));
-
-
-                
             }
+            else if(a.equals("push_back")){
+                char x = sc.next().charAt(0);
+                s = s + x;
+
         
         }
         
