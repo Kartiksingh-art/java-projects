@@ -47,7 +47,8 @@ public class StringFunctions {
                     arr[r] = temp;
                 }
                 s = new String(arr);
-            else if(a.equals("substr")){
+            }
+            if(a.equals("substr")){
                 
             }
         
@@ -55,5 +56,4 @@ public class StringFunctions {
         
         
     }
-}
 }
