@@ -12,7 +12,7 @@ public class StringFunctions {
                 s = s.substring(0,s.length()-1);
             }
             else if(a.equals("back ")){
-                System.out.println(s[t]);
+                System.out.println(s.charAt(t));
             }
         }
         
