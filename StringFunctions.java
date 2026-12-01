@@ -29,8 +29,18 @@ public class StringFunctions {
                 char[] arr = s.toCharArray();
                 Arrays.sort(arr,left-1,right);
                 s = new String(arr);
-                
             }
+            else if(a.equals("sort")){
+                int left = sc.nextInt();
+                int right = sc.nextInt();
+                if(left>right){
+                    int temp =left;
+                    left = right;
+                    right=temp;
+                }
+                char[] arr = s.toCharArray();
+                Arrays.reverse(arr,left-1,right);
+                s = new String(arr);
         }
         
         
