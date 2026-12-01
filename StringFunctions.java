@@ -48,7 +48,17 @@ public class StringFunctions {
                 }
                 s = new String(arr);
             }
-            if(a.equals("substr")){
+            else if(a.equals("substr")){
+                int left = sc.nextInt();
+                int right = sc.nextInt();
+                 if(left>right){
+                    int temp =left;
+                    left = right;
+                    right=temp;
+                }
+                System.out.println(s.substring(left-1, right));
+
+
                 
             }
         
