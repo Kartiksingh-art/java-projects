@@ -39,14 +39,18 @@ public class StringFunctions {
                     right=temp;
                 }
                 char[] arr = s.toCharArray();
-                for(int i=left-1, j=right-1; i<j; i++, j--){
-                    char temp = arr[i];
-                    arr[i] = arr[j];
-                    arr[j] = temp;
+                int l = left-1;
+                int r = right -1;
+                while (l<r) {
+                    char temp = arr[l];
+                    arr[l] = arr[r];
+                    arr[r] = temp;
                 }
                 s = new String(arr);
-                System.out.println(s);
+            else if(a.equals("substr")){
                 
+            }
+        
         }
         
         
