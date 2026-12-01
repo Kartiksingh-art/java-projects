@@ -9,7 +9,10 @@ public class StringFunctions {
         while(q-->0){
             String a = sc.next();
             if(a.equals("pop_back")){
-                s= s.substring(0,s.length()-1);
+                s = s.substring(0,s.length()-1);
+            }
+            else if(a.equals("back ")){
+                System.out.println(s[t]);
             }
         }
         
