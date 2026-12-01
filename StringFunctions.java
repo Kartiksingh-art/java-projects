@@ -45,6 +45,7 @@ public class StringFunctions {
                     arr[j] = temp;
                 }
                 s = new String(arr);
+                System.out.println(s);
                 
         }
         
