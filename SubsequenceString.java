@@ -1,15 +1,20 @@
 import java.util.Scanner;
-
 public class SubsequenceString {
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         String s = sc.next();
-        String b = s.substring(0, s.length());
-        if(s.equals(b)){
-            System.out.print("YES");
-        } else {
-            System.out.print("NO");
+        String b = "hello";
+        int j = 0;
+        for(int i=0;i<s.length();i++){
+            if(j<b.length() && s.charAt(j)==b.charAt(i)){
+                j++;
+            }
+
         }
-        sc.close();
+       if(j==b.length()){
+        System.out.println("Yes");
+       }else{
+        System.out.println("No");
+       }
     }
 }
