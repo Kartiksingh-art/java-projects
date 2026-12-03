@@ -23,18 +23,5 @@ public class LowestNumber {
 }
 }
  //for(int i=n-1;i>=0;i++){
-  //  System.out.println();
- //}
-
- // boolen p = true;
- //for(int i =0;i<n/2;i++){
-   // if(arr[i]!=arr[n-i-1]){
-   //     p = false;
-    //    break;
-    //}
- //}
- //if(p){
-   // System.out.println("YES");
- //}else{
-   // System.out.println("NO");
+  //  System.out.println(i+" ");
  //}
