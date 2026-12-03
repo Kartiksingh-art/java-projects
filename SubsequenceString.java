@@ -11,10 +11,10 @@ public class SubsequenceString {
             }
 
         }
-       if(j==b.length()){
-        System.out.println("Yes");
-       }else{
-        System.out.println("No");
+        if(j==b.length()){
+            System.out.println("Yes");
+        }else{
+            System.out.println("No");
        }
     }
 }
