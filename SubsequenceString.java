@@ -12,9 +12,9 @@ public class SubsequenceString {
 
         }
         if(j==b.length()){
-            System.out.println("Yes");
+            System.out.println("YES");
         }else{
-            System.out.println("No");
+            System.out.println("NO");
        }
     }
 }
