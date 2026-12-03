@@ -5,7 +5,7 @@ public class SubsequenceString {
         String s = sc.next();
         String b = "hello";
         int j = 0;
-        for(int i=0;i<s.length();i++){
+        for(int i=0;i < s.length();i++){
             if(j<b.length() && s.charAt(j)==b.charAt(i)){
                 j++;
             }
