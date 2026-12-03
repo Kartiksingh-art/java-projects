@@ -1,11 +1,11 @@
-import java.util.Scannner;
+import java.util.Scanner;
 public class prime1ton {;
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         boolean prime = true;
-        int i =2;
-        for (;i<=n;i++){
+        
+        for (int i =2;i<=n;i++){
             for(int j=2; j<i; j++){
                 if(i%j==0){
                     prime=false;
@@ -18,4 +18,4 @@ public class prime1ton {;
     }
     
 }
-}
+
