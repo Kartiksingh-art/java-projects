@@ -14,7 +14,7 @@ public class prime1ton {
                 }
             }
             if (prime) {
-                System.out.println(i);
+                System.out.print(i + " ");
             }
         }
         sc.close();
