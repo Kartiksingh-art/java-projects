@@ -11,7 +11,7 @@ public class LowestNumber {
         int min = Integer.MAX_VALUE;
         int position = 0;
         for(int i = 0; i<n;i++){
-            int x =arr[i];
+            int x = sc.nextInt();
             if(x<min){
                 min = x;
                 position = i;
