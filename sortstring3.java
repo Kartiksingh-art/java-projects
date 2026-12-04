@@ -10,7 +10,8 @@ public class sortstring3 {
             char[] arr = s.toCharArray();
             Arrays.sort(arr);
             s = new String(arr);
+            System.out.print(s);
         }
-        System.out.print(s);
+       
     }
 }
