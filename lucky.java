@@ -17,10 +17,10 @@ public class lucky {
             }
         }
         if(count%2!=0){
-            System.out.println("Lucky");
+            System.out.println("4" + "7");
         }
         else{
-            System.out.println("Unlucky");
+            System.out.println("-1");
         }
 
 }
