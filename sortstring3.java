@@ -11,5 +11,6 @@ public class sortstring3 {
             Arrays.sort(arr);
             s = new String(arr);
         }
+        System.out.print(s);
     }
 }
