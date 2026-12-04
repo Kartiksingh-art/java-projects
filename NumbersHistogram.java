@@ -8,8 +8,8 @@ public class NumbersHistogram {
         for(int i =0;i<b;i++){
             int v = sc.nextInt();
             for(int j = 0 ; j<v;j++){
-                System.out.println(s);
-            }
+                System.out.print(s);
+            }System.out.println();
         }
     }
 }
