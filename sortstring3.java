@@ -8,8 +8,8 @@ public class sortstring3 {
         for(int i =0;i<x;i++){
             String s = sc.next();
             char[] arr = s.toCharArray();
-                Arrays.sort(arr);
-                s = new String(arr);
+            Arrays.sort(arr);
+            s = new String(arr);
         }
     }
 }
