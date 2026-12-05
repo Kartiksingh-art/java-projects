@@ -14,7 +14,8 @@ public class X_ConvertToDecimal2 {
                 B /= 2;
             }
             double ans = Math.pow(2, count) -1;
-            System.out.println(ans);
+            int C = ans;
+            System.out.println(C);
         }
         sc.close();
     }
