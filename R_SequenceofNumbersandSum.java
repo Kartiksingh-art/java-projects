@@ -15,7 +15,7 @@ public class R_SequenceofNumbersandSum {
                 for (int i = min; i <= max; i++) {
                     
                     sum+=i;
-                    System.out.println(i + "sum = " + sum);
+                    System.out.print(i + "sum = " + sum);
 
                 }
             }
