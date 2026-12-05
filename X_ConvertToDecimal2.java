@@ -4,17 +4,18 @@ public class X_ConvertToDecimal2 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int N = sc.nextInt();
-        int ans =0;
-        for(int i = 0; i<N;i++){
+        for (int i = 0; i < N; i++) {
             int B = sc.nextInt();
             int count = 0;
-            while (B>0) {
-                if(B%2==1){
+            while (B > 0) {
+                if (B % 2 == 1) {
                     count++;
-                    B = B/2;
+                }
+                B /= 2;
             }
-        }ans=2 ** count-1;
-            
+            long ans = (1L << count) - 1;
+            System.out.println(ans);
         }
+        sc.close();
     }
 }
