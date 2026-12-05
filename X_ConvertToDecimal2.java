@@ -13,7 +13,7 @@ public class X_ConvertToDecimal2 {
                 }
                 B /= 2;
             }
-            long ans = (1L << count) - 1;
+            long ans = Math.pow(2, count) -1;
             System.out.println(ans);
         }
         sc.close();
