@@ -14,7 +14,7 @@ public class U_SomeSums {
                 sum += temp % 10;
                 temp = temp / 10;
             }if(sum>=A && sum<=B){
-                sum+=i;
+                ans+=i;
             }
         }System.out.println(ans);
     }
