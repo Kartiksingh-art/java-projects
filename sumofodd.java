@@ -15,7 +15,7 @@ public class sumofodd {
                 end = x;
             }
             int sum = 0;
-            for(int j = start; j <= end; j++){
+            for(int j = start + 1 ; j <= end; j++){
                 if(j%2 != 0){
                     sum += j;
                 }
