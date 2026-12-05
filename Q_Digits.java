@@ -8,8 +8,9 @@ public class Q_Digits {
         while(a>0){
             int b = sc.nextInt();
             lastdigit=b%10;
-            System.out.println(lastdigit + " ");
             lastdigit = lastdigit/10;
+            System.out.println(lastdigit + " ");
+           
         }
     }
 }
