@@ -7,7 +7,7 @@ public class U_SomeSums {
         int A = sc.nextInt();
         int B = sc.nextInt();
         int ans =0;
-        for(int i = 1 ; i<=20;i++){
+        for(int i = 1 ; i<=N;i++){
             int temp = i;
             int sum = 0;
             while(temp > 0) {
