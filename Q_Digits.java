@@ -7,10 +7,12 @@ public class Q_Digits {
         int lastdigit=0;
         for(int i =0;i<a;i++){
             int b = sc.nextInt();
+            while(b>0){
             lastdigit=b%10;
             System.out.println(lastdigit + " ");
             b = b/10;
            
         }
     }
+}
 }
