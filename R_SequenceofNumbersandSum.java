@@ -17,7 +17,7 @@ public class R_SequenceofNumbersandSum {
                     sum+=i;
                     System.out.print(i + " ");
 
-                }System.out.println("sum " + sum);
+                }System.out.println("sum =" + sum);
             }
             }
         }
