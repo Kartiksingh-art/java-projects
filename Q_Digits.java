@@ -5,7 +5,7 @@ public class Q_Digits {
         Scanner sc = new Scanner(System.in);
         int a = sc.nextInt();
         int lastdigit=0;
-        while(a>0){
+        for(int i =0;i<a;i++){
             int b = sc.nextInt();
             lastdigit=b%10;
             System.out.println(lastdigit + " ");
