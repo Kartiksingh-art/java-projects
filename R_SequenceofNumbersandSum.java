@@ -12,6 +12,9 @@ public class R_SequenceofNumbersandSum {
                 int max = Math.max(N, M);
                 int min = Math.min(N, M);
                 for (int i = min; i <= max; i++) {
+                    int sum =0;
+                    sum+=i;
+                    System.out.println(i + "sum = ");
 
                 }
             }
