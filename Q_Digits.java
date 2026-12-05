@@ -11,8 +11,7 @@ public class Q_Digits {
             lastdigit=b%10;
             System.out.println(lastdigit + " ");
             b = b/10;
-           
-        }
+        }System.out.println();
     }
 }
 }
