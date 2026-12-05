@@ -6,9 +6,9 @@ public class U_SomeSums {
         int N = sc.nextInt();
         int A = sc.nextInt();
         int B = sc.nextInt();
+        int sum = 0;
         for(int i = 1 ; i<=20;i++){
             int temp = i;
-            int sum = 0;
             while(temp > 0) {
                 sum += temp % 10;
                 temp = temp / 10;
