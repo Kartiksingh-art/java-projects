@@ -14,7 +14,6 @@ public class Z_ThreeNumbers {
                     }
                 }
             }
-        }
         System.out.println(count);
     }
 }
