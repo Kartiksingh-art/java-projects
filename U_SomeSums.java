@@ -6,15 +6,16 @@ public class U_SomeSums {
         int N = sc.nextInt();
         int A = sc.nextInt();
         int B = sc.nextInt();
-        int sum = 0;
+        int ans =0;
         for(int i = 1 ; i<=20;i++){
             int temp = i;
+            int sum = 0;
             while(temp > 0) {
                 sum += temp % 10;
                 temp = temp / 10;
             }if(sum>=A && sum<=B){
                 sum+=i;
             }
-        }System.out.println(sum);
+        }System.out.println(ans);
     }
 }
