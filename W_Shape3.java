@@ -6,7 +6,7 @@ public class W_Shape3 {
         int X = sc.nextInt();
         for(int i = 0;i<X;i++){
             for(int j = 0;j<i;j--){
-                System.out.println("*");
+                System.out.print("*");
             }System.out.println();
         }
     }
