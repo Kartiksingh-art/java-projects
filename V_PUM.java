@@ -6,7 +6,6 @@ public class V_PUM {
         int N = sc.nextInt();
         int count = 1;
         for(int i = 0;i<N;i++){
-            
             System.out.print(count + " ");
             count++;
             System.out.print(count + " ");
