@@ -9,7 +9,7 @@ public class Q_Digits {
             int b = sc.nextInt();
             while(b>0){
             lastdigit=b%10;
-            System.out.println(lastdigit + " ");
+            System.out.print(lastdigit + " ");
             b = b/10;
         }System.out.println();
     }
