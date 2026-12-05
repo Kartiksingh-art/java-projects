@@ -7,7 +7,7 @@ public class R_SequenceofNumbersandSum {
         while(true){
             int N = sc.nextInt();
             int M = sc.nextInt();
-            if (N==0 || M==0) {
+            if (N<=0 || M<=0) {
                 break;
             }else{
                 int max = Math.max(N, M);
@@ -15,9 +15,9 @@ public class R_SequenceofNumbersandSum {
                 for (int i = min; i <= max; i++) {
                     
                     sum+=i;
-                    System.out.print(i + "sum = " + sum);
+                    System.out.print(i + " ");
 
-                }
+                }System.out.println("sum " + sum);
             }
             }
         }
