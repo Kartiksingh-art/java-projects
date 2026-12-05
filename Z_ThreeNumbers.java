@@ -6,14 +6,15 @@ public class Z_ThreeNumbers {
         int K = sc.nextInt();
         int S = sc.nextInt();
         int count =0;
-        for(int x=0;x<K;x++){
-            for(int y=0;y<K;y++){
-                for(int z=0;z<K;z++){
+        for(int x=0;x<=K;x++){
+            for(int y=0;y<=K;y++){
+                int z = S - x - y;
                     if(x+y+z==S){
                         count++;
                     }
                 }
             }
-        }System.out.println(count);
+        }
+        System.out.println(count);
     }
 }
