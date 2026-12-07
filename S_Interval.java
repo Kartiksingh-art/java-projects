@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class interval {
+public class S_Interval {
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         double a = sc.nextDouble();
