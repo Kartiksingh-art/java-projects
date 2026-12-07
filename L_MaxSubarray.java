@@ -11,8 +11,8 @@ public class L_MaxSubarray {
                 arr[i] = sc.nextInt();
             }
             for(int x =0;x<B;x++){
+                 int max = arr[x];
                 for(int y =x;y<B;y++){
-                    int max = arr[x];
                     if(arr[y]>max){
                         max = arr[y];
                     }
