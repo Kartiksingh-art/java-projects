@@ -8,8 +8,12 @@ public class M_ReplaceMinMax {
         for(int i = 0;i<N;i++){
             arr[i] = sc.nextInt();
             int C = Math.max(arr[i], i);
-            
-
+            int B = Math.min(arr[i], i);
+            int temp =0;
+            C = temp;
+            B = C;
         }
+        
+
     }
 }
