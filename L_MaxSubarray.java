@@ -7,8 +7,19 @@ public class L_MaxSubarray {
         for(int i =0;i<N;i++){
             int B = sc.nextInt();
             int[] arr = new int[B];
-            arr[i] = sc.nextInt();
-            System.out.println(arr);
-        }
+            for(int j=0;j<B;j++){
+                arr[i] = sc.nextInt();
+            }
+            for(int x =0;x<B;x++){
+                for(int y =x;y<B;y++){
+                    int max = arr[x];
+                    if(arr[y]>max){
+                        max = arr[y];
+                    }
+                    System.out.print(max + " ");
+                }
+            }
+        }System.out.println();
     }
+    
 }
