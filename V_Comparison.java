@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class Comparison {
+public class V_Comparison {
     public static void main(String[] agrs){
         Scanner sc = new Scanner(System.in);
         int a = sc.nextInt();
