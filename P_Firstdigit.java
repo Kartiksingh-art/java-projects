@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class firsts {
+public class P_Firstdigit{
     public static void main(String[] args) {
         Scanner sc= new Scanner(System.in);
         long n = sc.nextLong();
