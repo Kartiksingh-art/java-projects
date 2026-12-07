@@ -1,14 +1,14 @@
 import java.util.Scanner;
-public class z {
+public class Z_HardCompare{
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         double a = sc.nextDouble();
         double b = sc.nextDouble();
         double c = sc.nextDouble();
         double d = sc.nextDouble();
-        double e = b * Math.log(a);
-        double f = c * Math.log(d);
-        if(e>f){
+        double left = b * Math.log(a);
+        double right = d * Math.log(c);
+        if(left>right){
             System.out.println("YES");
         }
         else{
