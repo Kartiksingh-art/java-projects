@@ -1,4 +1,4 @@
-package sheet2;
+
 import java.util.Scanner;
 public class fixed {
     public static void main(String[] args){
