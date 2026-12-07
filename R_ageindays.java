@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class ageindays {
+public class R_ageindays {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int Days = sc.nextInt();
