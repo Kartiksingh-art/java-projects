@@ -7,7 +7,7 @@ public class M_ReplaceMinMax {
         int[] arr = new int[N];
         for(int i = 0;i<N;i++){
             arr[i] = sc.nextInt();
-            int C = Math.max(arr, i);
+            int C = Math.max(arr[i], i);
             
 
         }
