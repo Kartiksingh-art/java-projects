@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class AliBaba {
+public class D_AliBaba {
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         Long a = sc.nextLong();
