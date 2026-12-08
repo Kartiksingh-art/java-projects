@@ -9,7 +9,7 @@ public class F_Reversing {
             arr[i] = sc.nextInt();
         }
         for(int j=n-1;j>0 ;j--){
-            System.out.println(arr[j]+" ");
+            System.out.print(arr[j]+" ");
         }
         }
 }
