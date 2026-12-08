@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class sheet2sort {
+public class H_Sorting {
      public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
