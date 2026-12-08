@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class digit{
+public class K_Sumdigit{
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         int n  = sc.nextInt();
