@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class sheet3b {
+public class B_Searching {
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
