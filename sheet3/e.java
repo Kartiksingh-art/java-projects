@@ -12,9 +12,9 @@ public class e{
                 Index = i+1;
 
             }
-            System.out.print(min + " " + Index);
-
-    }
+            
+        }
+        System.out.print(min + " " + Index);
     
 }
 }
