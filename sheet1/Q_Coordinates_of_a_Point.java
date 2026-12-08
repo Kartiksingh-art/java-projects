@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class Q_Coordinates{
+public class Q_Coordinates_of_a_Point{
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         double x= sc.nextDouble();

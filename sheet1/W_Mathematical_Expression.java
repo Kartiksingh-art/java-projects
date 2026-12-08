@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class W_MathematicalExpression {
+public class W_Mathematical_Expression {
     public static void main(String[] agrs){
         Scanner sc = new Scanner(System.in);
         int a = sc.nextInt();
@@ -35,4 +35,3 @@ public class W_MathematicalExpression {
     }
   }
     
-

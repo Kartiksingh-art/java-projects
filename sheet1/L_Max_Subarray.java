@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class L_MaxSubarray {
+public class L_Max_Subarray {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int N = sc.nextInt();

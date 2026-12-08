@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class G_PalindromeArrays {
+public class G_Palindrome_Array {
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         String str = sc.next();

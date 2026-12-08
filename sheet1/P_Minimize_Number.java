@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class P_MinimizeNumber {
+public class P_Minimize_Number {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();

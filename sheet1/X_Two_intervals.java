@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class X_Twointervals{
+public class X_Two_intervals{
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         int l1= sc.nextInt();

@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class D_Positionsinarray {
+public class D_Positions_in_array {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
@@ -13,4 +13,3 @@ public class D_Positionsinarray {
     }
 }
 }
-

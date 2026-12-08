@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class C_replacement {
+public class C_Replacement {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
@@ -22,4 +22,3 @@ public class C_replacement {
             
     }
 }
-

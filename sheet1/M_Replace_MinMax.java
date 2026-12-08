@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class M_ReplaceMinMax {
+public class M_Replace_MinMax {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int N = sc.nextInt();

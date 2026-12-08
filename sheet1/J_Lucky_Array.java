@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class J_Luckyarry {
+public class J_Lucky_Array {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();

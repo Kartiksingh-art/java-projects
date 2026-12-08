@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class Y_Thelast2digits{
+public class Y_The_last_2_digits{
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int a = sc.nextInt();

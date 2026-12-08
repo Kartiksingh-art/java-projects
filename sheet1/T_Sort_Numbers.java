@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class sorting{
+public class T_Sort_Numbers{
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         int n  = sc.nextInt();
@@ -15,7 +15,10 @@ public class sorting{
                     arr[j+1] = temp;
 
                 }
-            } 
+            }
+        }
+        for(int i = 0; i < n; i++){
+            System.out.print(arr[i] + " ");
         }
     }
 }
