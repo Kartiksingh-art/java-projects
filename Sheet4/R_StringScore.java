@@ -5,7 +5,6 @@ public class R_StringScore {
         Scanner sc = new Scanner(System.in);
         int N = sc.nextInt();
         int Score =0;
-        for(int i = 0;i<N;i++){
             String S = sc.next();
             for(int j=0;j<S.length();j++){
                 char ch = S.charAt(j);
@@ -22,4 +21,3 @@ public class R_StringScore {
         }
         System.out.println(Score);
     }
-}
