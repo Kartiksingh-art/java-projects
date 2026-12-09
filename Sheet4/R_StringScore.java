@@ -6,8 +6,9 @@ public class R_StringScore {
         int N = sc.nextInt();
         for(int i = 0;i<N;i++){
             String S = sc.next();
-        }for(int j=0;j<S.lenght();j++){
+            for(int j=0;j<S.length();j++){
 
+            }
         }
     }
 }
