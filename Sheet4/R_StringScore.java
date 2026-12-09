@@ -18,6 +18,6 @@ public class R_StringScore {
 
             }
 
+            System.out.println(Score);
         }
-        System.out.println(Score);
     }
