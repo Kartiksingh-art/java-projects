@@ -5,19 +5,18 @@ public class R_StringScore {
         Scanner sc = new Scanner(System.in);
         int N = sc.nextInt();
         int Score =0;
-            String S = sc.next();
-            for(int j=0;j<S.length();j++){
-                char ch = S.charAt(j);
-                if(ch=='V'){
-                    Score = Score + 5;
-                }else if(ch =='Z'){
-                    Score = Score/2;
-                }else if(ch=='W'){
-                    Score = Score + 2;
-                }
-
+        String S = sc.next();
+        for(int j=0;j<N;j++){
+            char ch = S.charAt(j);
+            if(ch=='V'){
+                Score = Score + 5;
+            }else if(ch =='Z'){
+                Score = Score/2;
+            }else if(ch=='W'){
+                Score = Score + 2;
             }
 
-            System.out.println(Score);
+        }
+        System.out.println(Score);
         }
     }
