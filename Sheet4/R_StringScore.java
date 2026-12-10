@@ -4,19 +4,55 @@ public class R_StringScore {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int N = sc.nextInt();
-        int Score =0;
         String S = sc.next();
+        char[] A = S.toCharArray();
+        int[] next = new int[N];
         for(int j=0;j<N;j++){
-            char ch = S.charAt(j);
-            if(ch=='V'){
-                Score = Score + 5;
-            }else if(ch =='Z'){
-                Score = Score/2;
-            }else if(ch=='W'){
-                Score = Score + 2;
+            next[j] = j+1;
+        }
+        next[N-1] = -1;
+        long Score =0;
+        int current =0;
+        int last = N-1;
+        while(current != -1){
+            char ch = A[current];
+            if(ch == 'V'){
+                Score+=5;
+            }else if(ch =='W'){
+                Score+=2;
+            }else if(ch=='X'){
+                int remove = next[current];
+                if(remove != -1){
+                    next[current] = next[remove];
+                    if(next[current] == -1){
+                        last = current;
+                    }
+                }
+            }else if(ch=='Y'){
+                int move = next[current];
+                if(next[current] != -1){
+                    last = current;
+                }
+                next[last] = next[move];
+                next[move] =-1;
+                last = move;
+            }else if(ch=='Z'){
+                int remove  = next[current];
+                if (remove != -1) {
+                    if(A[remove] != -1){
+                        last = current;
+                    }
+                }else if(A[remove] == -1){
+                    if(remove)
+                    Score/=2;
+                    next[current] = next[remove];
+                    if(next[current] == -1){
+                        last = current;
+                    }
+                }
+                }
             }
+        }
 
-        }
-        System.out.println(Score);
-        }
     }
+    
