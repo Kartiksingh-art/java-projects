@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class Sheet2_D {
+public class D_Sheet2 {
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
             while(true){
