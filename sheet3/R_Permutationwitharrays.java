@@ -13,11 +13,8 @@ public class R_Permutationwitharrays {
 
             for (int j = 0; j < n; j++) {
                 arr[j] = sc.nextInt();
-            }
-            for (int j = 0; j < n; j++) {
-                s[j] = sc.nextInt();
-            }
-
+                 s[j] = sc.nextInt();
+                
             Arrays.sort(arr);
             Arrays.sort(s);
             if(Arrays.equals(arr, s)){
@@ -27,4 +24,5 @@ public class R_Permutationwitharrays {
             }
         }
     }
+}
 }
