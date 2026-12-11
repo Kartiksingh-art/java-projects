@@ -16,6 +16,6 @@ public class R_Permutationwitharrays {
             }
             Arrays.sort(arr);
             Arrays.sort(s);
-        }
+        }if(Arrays.equals(arr, s))
     }
 }
