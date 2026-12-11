@@ -10,7 +10,7 @@ public class W_MirrorArray {
             for(int j=0;j<N;j++){
                 arr[i][j]= sc.nextInt();
             }
-        }for(int x =N-1 ; x>=0;x--){
+        }for(int x =N ; x>=0;x--){
             for(int y =M-1;y>=0;y--){
             System.out.print(arr[x][y] + " ");
         }
