@@ -5,15 +5,27 @@ public class M_Replace_MinMax {
         Scanner sc = new Scanner(System.in);
         int N = sc.nextInt();
         int[] arr = new int[N];
-        for(int i = 0;i<N;i++){
-            arr[i] = sc.nextInt();}
-            for(int j=0;j<N;j++){
-            int C = Math.max(arr[j]);
-            int B = arr[j];
-            int temp =0;
-            C = temp;
-            B = C;
-        }System.out.println(C,B);
-        
+        int minIndex = 0;
+        int maxIndex = 0;
+
+        for (int i = 0; i < N; i++) {
+            arr[i] = sc.nextInt();
+
+            if (arr[i] < arr[minIndex]) {
+                minIndex = i;
+            }
+
+            if (arr[i] > arr[maxIndex]) {
+                maxIndex = i;
+            }
+        }
+
+        int temp = arr[minIndex];
+        arr[minIndex] = arr[maxIndex];
+        arr[maxIndex] = temp;
+
+        for (int i = 0; i < N; i++) {
+            System.out.print(arr[i] + " ");
+        }
     }
 }
