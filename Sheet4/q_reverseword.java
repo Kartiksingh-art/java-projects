@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class q_reverseword {
+public class Q_reverseword {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         String N = sc.nextLine();
