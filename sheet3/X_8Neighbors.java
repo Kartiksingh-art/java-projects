@@ -47,7 +47,5 @@ public class X_8Neighbors {
         } else {
             System.out.println("no");
         }
-
-        sc.close();
     }
 }
