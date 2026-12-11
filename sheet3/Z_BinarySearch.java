@@ -1,3 +1,4 @@
+import java.util.Arrays;
 import java.util.Scanner;
 
 public class Z_BinarySearch {
@@ -9,6 +10,7 @@ public class Z_BinarySearch {
         for(int i = 0;i<N;i++){
             arr[i] = sc.nextInt();
         }
+        Arrays.sort(arr);
         for(int j = 0; j < M; j++){
             int X = sc.nextInt();
             boolean found = false;
