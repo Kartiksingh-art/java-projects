@@ -19,7 +19,8 @@ public class L_Max_Subarray {
                     System.out.print(max + " ");
                 }
             }
-        }System.out.println();
+            System.out.println();
+        }
     }
     
 }
