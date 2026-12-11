@@ -12,9 +12,9 @@ public class T_Matrix {
                 arr[i][j]=sc.nextInt();
             }
         }
-        for(int x = 0;x<N-1;x++){
+        for(int x = 0;x<N;x++){
             sum1 += arr[x][x];
-            sum2 += arr[x][N - 1 - y];
+            sum2 += arr[x][N - 1 - x];
         }
         int ans = Math.abs(sum1 - sum2);
         System.out.println(ans);
