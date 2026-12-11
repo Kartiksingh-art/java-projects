@@ -11,7 +11,7 @@ public class U_IsBasubsequenceofA {
             arr[i] = sc.nextInt();
         }
         for(int j =0;j<M;j++){
-            arr[j] = sc.nextInt();
+            s[j] = sc.nextInt();
         }
         int x = 0;
         int u = 0;
