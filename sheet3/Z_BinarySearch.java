@@ -18,7 +18,11 @@ public class Z_BinarySearch {
                     break;
                 }
             }
-            System.out.println(found ? "found" : "not found");
+           if(found){
+            System.out.println("found");
+           }else{
+            System.out.println("not found");
+           }
         }
     }
 }
