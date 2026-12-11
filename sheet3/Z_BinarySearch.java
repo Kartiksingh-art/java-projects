@@ -8,14 +8,17 @@ public class Z_BinarySearch {
         int[] arr = new int[N];
         for(int i = 0;i<N;i++){
             arr[i] = sc.nextInt();
-        }for(int j=0;j<M;j++){
+        }
+        for(int j = 0; j < M; j++){
             int X = sc.nextInt();
-        }for(int x =0;x<N;x++){
-            if(arr[x]==X){
-                System.out.println("found");
-            }else{
-                System.out.println("not found");
+            boolean found = false;
+            for(int x = 0; x < N; x++){
+                if(arr[x] == X){
+                    found = true;
+                    break;
+                }
             }
+            System.out.println(found ? "found" : "not found");
         }
     }
 }
