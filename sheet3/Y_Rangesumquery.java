@@ -13,8 +13,8 @@ public class Y_Rangesumquery {
             int X = sc.nextInt();
             int Y = sc.nextInt();
             int sum = 0;
-            for(int x=X;x<Y+1;x++){
-                sum += arr[x+1];
+            for(int x=X;x<Y;x++){
+                sum += arr[x];
             }
             System.out.println(sum);
         }
