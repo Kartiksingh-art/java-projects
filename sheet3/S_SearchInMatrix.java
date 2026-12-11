@@ -17,12 +17,14 @@ public class S_SearchInMatrix {
             for (int j = 0; j < M; j++) {
                 if(arr[i][j] == X){
                     exit = true;
-                }else{
-                    exit = false;
+                    break;
                 }
             }
+            if (exit) {
+                break;
+            }
         }
-        if(exit == true){
+        if(exit){
             System.out.println("will not take number");
         }else{
             System.out.println("will take number");
