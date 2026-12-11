@@ -7,7 +7,7 @@ public class W_MirrorArray {
         int M = sc.nextInt();
         int[][] arr = new int[N][M];
         for(int i = 0; i<N;i++){
-            for(int j=0;j<N;j++){
+            for(int j=0;j<M;j++){
                 arr[i][j]= sc.nextInt();
             }
         }for(int x =0 ; x<N;x++){
