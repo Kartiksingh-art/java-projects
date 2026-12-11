@@ -15,8 +15,8 @@ public class X_8Neighbors {
         X--;
         Y--;
         boolean found = true;
-        for (int row = X - 1; row <= X + 1; row++) {
-        for (int j = Y - 1; j <= Y + 1; j++) {
+        for (int row = X - 1; row < X + 1; row++) {
+        for (int j = Y - 1; j < Y + 1; j++) {
             if (row == X && j == Y) {
                 continue;
             }if (row >= 0 && row < N && j >= 0 && j < M) {
