@@ -15,7 +15,7 @@ public class W_MirrorArray {
             System.out.print(arr[x][y] + " ");
         }
         
+        System.out.println();
     }
-    System.out.println();
     }
 }
