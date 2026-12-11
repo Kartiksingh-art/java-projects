@@ -10,15 +10,27 @@ public class X_8Neighbors {
             for(int j=0;j<M;j++){
                 arr[N][M]=sc.next().charAt(0);
             }
-            int X = sc.nextInt();
-            int Y = sc.nextInt();
-            X--;
-            Y--;
-            boolean found = true;
-            for (int row = X - 1; row <= X + 1; row++) {
-            for (int j = Y - 1; j <= Y + 1; j++) {
+        int X = sc.nextInt();
+        int Y = sc.nextInt();
+        X--;
+        Y--;
+        boolean found = true;
+        for (int row = X - 1; row <= X + 1; row++) {
+        for (int j = Y - 1; j <= Y + 1; j++) {
+            if (i == X && j == Y) {
+                continue;
+            }if (i >= 0 && i < N && j >= 0 && j < M) {
+                if (arr[i][j] != 'x') {
+                    found = false;}
+                }
+
+            }
+        }
+         if (found) {
+            System.out.println("yes");
+        } else {
+            System.out.println("no");
         }
     }
 }
-    }
 }
