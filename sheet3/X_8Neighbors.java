@@ -17,10 +17,10 @@ public class X_8Neighbors {
         boolean found = true;
         for (int row = X - 1; row <= X + 1; row++) {
         for (int j = Y - 1; j <= Y + 1; j++) {
-            if (i == X && j == Y) {
+            if (row == X && j == Y) {
                 continue;
-            }if (i >= 0 && i < N && j >= 0 && j < M) {
-                if (arr[i][j] != 'x') {
+            }if (row >= 0 && row < N && j >= 0 && j < M) {
+                if (arr[row][j] != 'x') {
                     found = false;}
                 }
 
