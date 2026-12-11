@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class sheet1sort {
+public class T_SortNumber {
         public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int a = sc.nextInt();
