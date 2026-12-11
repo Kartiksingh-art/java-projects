@@ -14,7 +14,8 @@ public class R_Permutationwitharrays {
                 arr[j] = sc.nextInt();
                 arr[j] = sc.nextInt();
             }
-        }Arrays.sort(arr);
-         Arrays.sort(s);
+            Arrays.sort(arr);
+            Arrays.sort(s);
+        }
     }
 }
