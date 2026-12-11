@@ -12,8 +12,9 @@ public class W_MirrorArray {
             }
         }for(int x =M-1 ; x>=0;x--){
             for(int y =N-1;y>=0;y--){
-            System.out.println(arr[x][y]);
+            System.out.print(arr[y][x]);
         }
+        System.out.println();
     }
     }
 }
