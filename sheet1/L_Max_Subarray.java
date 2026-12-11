@@ -8,7 +8,7 @@ public class L_Max_Subarray {
             int B = sc.nextInt();
             int[] arr = new int[B];
             for(int j=0;j<B;j++){
-                arr[i] = sc.nextInt();
+                arr[j] = sc.nextInt();
             }
             for(int x =0;x<B;x++){
                  int max = arr[x];
