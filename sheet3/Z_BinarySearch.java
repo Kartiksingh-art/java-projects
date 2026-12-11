@@ -13,18 +13,25 @@ public class Z_BinarySearch {
         Arrays.sort(arr);
         for(int j = 0; j < M; j++){
             long X = sc.nextLong();
+            int left = 0;
+            int right = N - 1;
             boolean found = false;
-            for(int x = 0; x < N; x++){
-                if(arr[x] == X){
+             while (left <= right) {
+                int mid = left + (right - left) / 2;
+                if (arr[mid] == X) {
                     found = true;
                     break;
+                } else if (arr[mid] < X) {
+                    left = mid + 1;
+                } else {
+                    right = mid - 1;
                 }
             }
-           if(found){
+
+        if(found){
             System.out.println("found");
-           }else{
+        }else{
             System.out.println("not found");
            }
         }
     }
-}
