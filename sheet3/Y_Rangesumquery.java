@@ -14,7 +14,7 @@ public class Y_Rangesumquery {
             int Y = sc.nextInt();
             int sum = 0;
             for(int x=X;x<Y;x++){
-                sum += arr[x];
+                sum += arr[x+1];
             }
             System.out.println(sum);
         }
