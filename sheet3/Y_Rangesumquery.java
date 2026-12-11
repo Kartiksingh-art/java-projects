@@ -9,7 +9,7 @@ public class Y_Rangesumquery {
         for(int i=0;i<N;i++){
             arr[i]=sc.nextInt();
         }
-        for(int j=1;j<M;j++){
+        for(int j=0;j<M;j++){
             int X = sc.nextInt();
             int Y = sc.nextInt();
             int sum = 0;
