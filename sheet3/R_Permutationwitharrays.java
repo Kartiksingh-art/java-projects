@@ -20,8 +20,11 @@ public class R_Permutationwitharrays {
 
             Arrays.sort(arr);
             Arrays.sort(s);
-
-            System.out.println(Arrays.equals(arr, s) ? "YES" : "NO");
+            if(Arrays.equals(arr, s)){
+                System.out.println("yes");
+            }else{
+                System.out.println("no");
+            }
         }
     }
 }
