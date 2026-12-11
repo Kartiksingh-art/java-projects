@@ -17,11 +17,11 @@ public class R_Permutationwitharrays {
                 
             Arrays.sort(arr);
             Arrays.sort(s);
-            if(Arrays.equals(arr, s)){
-                System.out.println("yes");
-            }else{
-                System.out.println("no");
-            }
+        }
+        if(Arrays.equals(arr, s)){
+            System.out.println("yes");
+        }else{
+            System.out.println("no");
         }
     }
 }
