@@ -10,7 +10,7 @@ public class U_IsBasubsequenceofA {
         for(int i =0;i<N;i++){
             arr[i] = sc.nextInt();
         }
-        for(int j =0;j<N;j++){
+        for(int j =0;j<M;j++){
             arr[j] = sc.nextInt();
         }
         int x = 0;
