@@ -6,14 +6,17 @@ public class Y_Rangesumquery {
         int N = sc.nextInt();
         int M = sc.nextInt();
         int[] arr = new int[N];
-        int sum = 0;
         for(int i=0;i<N;i++){
             arr[i]=sc.nextInt();
-        }for(int j=0;j<M;j++){
+        }
+        for(int j=0;j<M;j++){
             int X = sc.nextInt();
             int Y = sc.nextInt();
-        }for(int x=X;x=Y;x++){
-
+            int sum = 0;
+            for(int x=X;x<=Y;x++){
+                sum += arr[x];
+            }
+            System.out.println(sum);
         }
 
     }
