@@ -7,27 +7,19 @@ public class D_AliBaba {
         long b = sc.nextLong();
         long c = sc.nextLong();
         double d = sc.nextDouble();
-        if(a+b+c==d){
+        if (a + b + c == d ||
+            a + b - c == d ||
+            a - b + c == d ||
+            a - b - c == d ||
+            a * b + c == d ||
+            a * b - c == d ||
+            a + b * c == d ||
+            a - b * c == d ||
+            a * b * c == d) {
+
             System.out.println("YES");
-        }else if(a+b-c==d){
-            System.out.println("YES");
-        }else if(a+b*c==d){
-            System.out.println("YES");
-        }else if(a-b+c==d){
-            System.out.println("YES");
-        }else if(a-b-c==d){
-            System.out.println("YES");
-        }else if(a-b*c==d){
-            System.out.println("YES");
-        }else if(a*b-c==d){
-            System.out.println("YES");
-        }else if(a*b+c==d){
-            System.out.println("YES");
-        }else if(a*b*c==d){
-            System.out.println("YES");
-        }else{
+        } else {
             System.out.println("NO");
         }
     }
-    
 }
