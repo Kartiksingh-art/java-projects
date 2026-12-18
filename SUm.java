@@ -1,7 +1,6 @@
 package java;
 
 import java.util.Scanner;
-
 public class SUm {
     public int[] twoSum(int[] nums, int target) {
         Scanner sc = new Scanner(System.in);
@@ -10,20 +9,17 @@ public class SUm {
 
         for (int i = 0; i < B; i++) {
             a[i] = sc.nextInt();
+            int Target = sc.next();
         }
-
-        int Target = sc.nextInt();
-
-        for (int i = 0; i < a.length; i++) {
-            for (int j = i + 1; j < a.length; j++) {
-                if (a[i] + a[j] == Target) {
-                    return new int[]{i, j};
+        for(int j=0;j<a.length;j++){
+            for(int x =1;x<a.length;x++){
+                if(a[i]+a[j] == Target){
+                    System.out.println(a[i] + a[j]);
                 }
             }
         }
-
-        return new int[]{-1, -1};
-    }
+        }
+}
 }
 
 
