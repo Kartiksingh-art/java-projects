@@ -7,7 +7,7 @@ public class E_IntervalSweep {
         int R = sc.nextInt();
         if( L ==0 || R ==0){
             System.out.println("NO");
-        }else if(L%2 == 0 || R%2 ==0){
+        }else if(L%2 == 0 || R%2 !=0){
             System.out.println("YES");
         }
     }
