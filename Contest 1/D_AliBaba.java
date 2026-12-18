@@ -6,7 +6,7 @@ public class D_AliBaba {
         Long a = sc.nextLong();
         long b = sc.nextLong();
         long c = sc.nextLong();
-        double d = sc.nextDouble();
+        long d = sc.nextLong();
         if (a + b + c == d ||
             a + b - c == d ||
             a - b + c == d ||
