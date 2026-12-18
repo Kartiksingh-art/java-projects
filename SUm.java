@@ -2,15 +2,21 @@ package java;
 
 import java.util.Scanner;
 public class SUm {
-    public int[] twoSum(int[] nums, int target) {
-        for (int i = 0; i < nums.length; i++) {
-            for (int j = i + 1; j < nums.length; j++) {
-                if (nums[i] + nums[j] == target) {
-                    return new int[] {i, j};
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int B = sc.nextInt();
+        int[] nums = new int[B];
+        int Target = sc.nextInt();
+
+        for (int i = 0; i < B; i++) {
+            nums[i] = sc.nextInt();
+        }for(int j=0;j<nums.length;j++){
+            for(int x =j+1;x<nums.length;x++){
+                if(nums[j]+nums[x] == Target){
+                    System.out.println(nums[j] + nums[x]);
                 }
             }
         }
-        return new int[0];
         }
 }
 
