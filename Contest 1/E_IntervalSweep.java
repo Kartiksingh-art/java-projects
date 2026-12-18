@@ -5,11 +5,14 @@ public class E_IntervalSweep {
         Scanner sc = new Scanner(System.in);
         int L = sc.nextInt();
         int R = sc.nextInt();
-        if( L !=0 || R!=0){
+        if (L == 0 && R == 0) {
             System.out.println("YES");
-        }else(L%2 == 0 || R%2 ==0){
+        } else if (Math.abs(L - R) <= 1) {
+            System.out.println("YES");
+        } else {
             System.out.println("NO");
         }
+        sc.close();
     }
 }
 
