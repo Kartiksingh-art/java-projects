@@ -1,5 +1,4 @@
 package java;
-
 import java.util.Scanner;
 public class SUm {
     public static void main(String[] args){
