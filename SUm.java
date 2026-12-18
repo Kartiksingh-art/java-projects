@@ -6,7 +6,6 @@ public class SUm {
         int B = sc.nextInt();
         int[] nums = new int[B];
         int Target = sc.nextInt();
-
         for (int i = 0; i < B; i++) {
             nums[i] = sc.nextInt();
         }for(int j=0;j<nums.length;j++){
@@ -16,8 +15,9 @@ public class SUm {
                 }
             }
         }
-        }
+    }
 }
+
 
 
 
