@@ -7,19 +7,13 @@ public class D_AliBaba {
         long b = sc.nextLong();
         long c = sc.nextLong();
         long d = sc.nextLong();
-        if (a + b + c == d ||
-            a + b - c == d ||
-            a - b + c == d ||
-            a - b - c == d ||
-            a * b + c == d ||
-            a * b - c == d ||
-            a + b * c == d ||
-            a - b * c == d ||
-            a * b * c == d) {
+        boolean ans =(a + b - c == d) || (a + b * c == d) || (a - b + c == d) || (a - b * c == d) || (a * b + c == d) || (a * b - c == d);
 
+        if(ans){
             System.out.println("YES");
         } else {
             System.out.println("NO");
         }
     }
+
 }
