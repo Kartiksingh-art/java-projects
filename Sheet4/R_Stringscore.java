@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class R_Sorting {
+public class R_Stringscore {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
