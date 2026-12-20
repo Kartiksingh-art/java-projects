@@ -30,28 +30,33 @@ public class R_StringScore {
                 }
             }else if(ch=='Y'){
                 int move = next[current];
-                if(next[current] != -1){
-                    last = current;
+                if(move != -1 && move != last){
+                    next[current] = next[move];
+                    next[last] = move;
+                    next[move] = -1;
+                    last = move;
                 }
-                next[last] = next[move];
-                next[move] =-1;
-                last = move;
             }else if(ch=='Z'){
-                int remove  = next[current];
-                if (remove != -1) {
-                    if(A[remove] != -1){
-                        last = current;
+                int remove = next[current];
+                if(remove != -1){
+                    if(A[remove] == 'V'){
+                        Score /= 5;
+                    }else if(A[remove] == 'W'){
+                        Score /= 2;
+                    }else{
+                        remove = -1;
                     }
-                }else if(A[remove] == -1){
-                    Score/=2;
-                    next[current] = next[remove];
-                    if(next[current] == -1){
-                        last = current;
+
+                    if(remove != -1){
+                        next[current] = next[remove];
+                        if(remove == last){
+                            last = current;
+                         }
                     }
+}
                 }
                 }
             }
         }
 
-    }
-
+    
