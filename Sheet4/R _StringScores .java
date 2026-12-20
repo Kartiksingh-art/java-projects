@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class R_StringScores {
+class R_StringScores {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
@@ -84,6 +84,4 @@ public class R_StringScores {
         
         sc.close();
     }
-}
-
 }
