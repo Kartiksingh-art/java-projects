@@ -79,9 +79,9 @@ public class R_StringScore {
             }
 
             current = next[current];
-            System.out.println("Current: " + current + " Score: " + Score);
+            
         }
-
+        System.out.println("Current: " + current + " Score: " + Score);
         System.out.println(Score);
         sc.close();
     }
