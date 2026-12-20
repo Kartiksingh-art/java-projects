@@ -81,7 +81,7 @@ public class R_Sorting {
             current = next[current];
             
         }
-        System.out.println("Current: " + current + " Score: " + Score);
+        System.out.println(Score);
         
         sc.close();
     }
