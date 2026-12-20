@@ -82,7 +82,7 @@ public class R_StringScore {
             
         }
         System.out.println("Current: " + current + " Score: " + Score);
-        System.out.println(Score);
+        
         sc.close();
     }
 }
