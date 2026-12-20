@@ -43,7 +43,6 @@ public class R_StringScore {
                         last = current;
                     }
                 }else if(A[remove] == -1){
-                    if(remove)
                     Score/=2;
                     next[current] = next[remove];
                     if(next[current] == -1){
@@ -55,4 +54,4 @@ public class R_StringScore {
         }
 
     }
-    
+
