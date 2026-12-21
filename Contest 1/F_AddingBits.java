@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class FAddingBits {
+public class F_AddingBits {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         long A = sc.nextLong();
