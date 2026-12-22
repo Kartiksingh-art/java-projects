@@ -24,11 +24,12 @@ public class Binarysearch {
                 low = mid +1;
                 
             }
-        }if(ans){
+        if(ans){
             System.out.println("Yes");
         }else{
             System.out.println("No");
         }
         
     }
+}
 }
