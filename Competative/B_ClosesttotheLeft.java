@@ -4,22 +4,20 @@ import java.util.Scanner;
 public class B_ClosesttotheLeft {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        int N = sc.nextInt();
-        int M = sc.nextInt();
-        int[] arr = new int[N];
-        for(int i = 0 ;i<N;i++){
-            arr[i] = sc.nextInt();
-        }Arrays.sort(arr);
-        for(int j=0;j<M;j++){
-            int x = sc.nextInt();
-            int low = 0;
-            int high = arr.length-1;
-            while(low<=high){
-                int mid = low + (high - low)/2;
-                if(arr[mid]==x){
-                    
-                }
+        int[] N = {1,3,5,5,5,7,9};  
+        int M = 5;        
+        // LOWER BOUND
+        int low =0;
+        int high = N.length;
+        while (low<high) {
+            int mid = low + (high-low)/2;
+            if(N[mid]>=M){
+                high = mid;
+            }else{
+                low = mid+1;
             }
         }
+        int lowerbound = low;
+        System.out.println(lowerbound);
     }
 }
