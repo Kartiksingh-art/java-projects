@@ -9,7 +9,8 @@ public class D_Fastsearch {
         int N = sc.nextInt();
         for(int i = 0;i<M;i++){
             arr[i] = sc.nextInt();
-        }Arrays.sort(arr);
+        }
+        Arrays.sort(arr);
         for(int j =0;j<N;j++){
             int low = sc.nextInt();
             int high = sc.nextInt();
