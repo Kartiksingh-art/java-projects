@@ -5,7 +5,7 @@ public class D_Fastsearch {
         Scanner sc = new Scanner(System.in);
         int M = sc.nextInt();
         int[] arr = new int[M];
-        for(int i = 0;i<M;i++){
+        for(int i = 0;i<=M;i++){
             arr[i] = sc.nextInt();
         }
         int N = sc.nextInt();
