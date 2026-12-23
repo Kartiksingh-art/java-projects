@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class count {
+public class E_count {
       public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         String str = sc.nextLine();
