@@ -1,4 +1,5 @@
 import java.util.Scanner;
+import java.util.Arrays;
 
 public class D_Fastsearch {
     public static void main(String[] args) {
@@ -8,7 +9,7 @@ public class D_Fastsearch {
         int N = sc.nextInt();
         for(int i = 0;i<M;i++){
             arr[i] = sc.nextInt();
-        }
+        }Arrays.sort(arr);
         for(int j =0;j<N;j++){
             int low = sc.nextInt();
             int high = sc.nextInt();
