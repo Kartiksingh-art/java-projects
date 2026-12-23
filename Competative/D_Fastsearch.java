@@ -26,7 +26,6 @@ public class D_Fastsearch {
             }
         }
         int lowerbound = low;
-        System.out.println(lowerbound);
 
         // UPPER BOUND
         lows =low;
@@ -40,7 +39,8 @@ public class D_Fastsearch {
             }
         }
         int upperbound = low;
-        System.out.println(upperbound);
-    }
+        int sum = lowerbound - upperbound;
+        System.out.println(sum);
         }
     }
+}
