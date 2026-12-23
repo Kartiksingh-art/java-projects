@@ -1,7 +1,7 @@
 import java.util.Arrays;
 import java.util.Scanner;
 
-public class B_ClosesttotheLeft {
+public class Binarysearchlbandup {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int[] N = {1,3,5,5,5,7,9};  
