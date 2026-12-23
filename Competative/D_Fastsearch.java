@@ -31,7 +31,7 @@ public class D_Fastsearch {
         highs= high ;
         while (low<high) {
             int mid = low + (high-low)/2;
-            if(M[mid]>M){
+            if(arr[mid]>M){
                 high = mid;
             }else{
                 low = mid+1;
