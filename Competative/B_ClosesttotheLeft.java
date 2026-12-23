@@ -19,5 +19,19 @@ public class B_ClosesttotheLeft {
         }
         int lowerbound = low;
         System.out.println(lowerbound);
+
+        // UPPER BOUND
+        low =0;
+        high = N.length;
+        while (low<high) {
+            int mid = low + (high-low)/2;
+            if(N[mid]>M){
+                high = mid;
+            }else{
+                low = mid+1;
+            }
+        }
+        int upperbound = low;
+        System.out.println(upperbound);
     }
 }
