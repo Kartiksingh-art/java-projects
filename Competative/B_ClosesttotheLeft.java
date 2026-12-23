@@ -5,7 +5,7 @@ public class B_ClosesttotheLeft {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int[] N = {1,3,5,5,5,7,9};  
-        int M = 10;        
+        int M = 5;        
         // LOWER BOUND
         int low =0;
         int high = N.length;
