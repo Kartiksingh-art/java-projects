@@ -22,7 +22,7 @@ public class C_ClosesttotheRight {
                     low = mid +1;
                 }       
             }
-            int lowerbound = low;
+            int lowerbound = low +1 ;
             System.out.println(lowerbound);
         }
     }
