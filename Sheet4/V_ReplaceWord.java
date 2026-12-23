@@ -5,7 +5,8 @@ public class V_ReplaceWord {
         String S = sc.nextLine();
         String ans = " ";
         for(int i =0;i<S.length();i++){
-            if (i + 5 <= S.length() && S.substring(i, i + 5).equals("EGYPT")) {
+            if(i + 5 <= S.length() && S.substring(i, i+5).equals("EGYPT")){
+                ans += " ";
                 i += 4;
             }else {
                  ans += S.charAt(i);
