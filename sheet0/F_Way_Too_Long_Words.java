@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class last {
+public class F_Way_Too_Long_Words {
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         int t = sc.nextInt();
