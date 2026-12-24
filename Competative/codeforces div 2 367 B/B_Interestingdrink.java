@@ -14,7 +14,7 @@ public class B_Interestingdrink {
         for(int j=0;j<M;j++){
             int x = sc.nextInt();
             int low = 0;
-            int high = arr.length;
+            int high = arr.length -1 ;
             while (low<high) {
                 int mid = low +(high +low)/2;
                 if(arr[mid]>x){
@@ -25,8 +25,7 @@ public class B_Interestingdrink {
                 
             }
             int upperbound = low;
-            System.out.println(upperbound);
-            
+            System.out.println(upperbound); 
         }
     }
     
