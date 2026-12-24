@@ -21,10 +21,10 @@ public class B_Interestingdrink {
                 int mid = low +(high -low)/2;
                 if(arr[mid]>x)
                 {
-                    high = mid +1 ;
+                    high = mid  ;
                 }else 
                 {
-                    low = mid ;
+                    low = mid + 1 ;
                 }
             }
             int upperbound = low;
