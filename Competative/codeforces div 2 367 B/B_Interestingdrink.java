@@ -11,7 +11,7 @@ public class B_Interestingdrink {
             arr[i] = sc.nextInt();
         }
         Arrays.sort(arr);
-        for(int j=0;j<=M;j++){
+        for(int j=0;j<M;j++){
             int x = sc.nextInt();
             int low = 0;
             int high = arr.length;
