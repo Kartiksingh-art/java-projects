@@ -24,8 +24,21 @@ public class B_Worms271 {
                 }
                 
             }
-            int upperbound = low +1 ;
-            System.out.println(upperbound);
+            int upperbound = low ;
+
+            low =0;
+            high = arr.length;
+            while (low<high) {
+                int mid = low + (high-low)/2;
+                if(arr[mid]>=M){
+                high = mid;
+            }else{
+                low = mid+1;
+            }
+            }
+            int lowerbound = low;
+            int sum = upperbound - lowerbound;
+            System.out.println(sum);
         }
     }
 }
