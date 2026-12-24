@@ -13,6 +13,19 @@ public class B_Interestingdrink {
         Arrays.sort(arr);
         for(int j=0;j<M;j++){
             int x = sc.nextInt();
+            int low = 0;
+            int high = arr.length;
+            while (low<high) {
+                int mid = low +(high +low)/2;
+                if(arr[mid]>x){
+                    high = mid;
+                }else {
+                    low = mid + 1;
+                }
+                
+            }
+            int upperbound = low;
+            System.out.println(upperbound);
             
         }
     }
