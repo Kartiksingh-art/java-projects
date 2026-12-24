@@ -38,8 +38,7 @@ public class B_Worms271 {
                 }
             }
             int upperbound = low;
-            int sum = upperbound - lowerbound;
-            System.out.println(sum);
+            System.out.println(upperbound);
     }
 }
 }
