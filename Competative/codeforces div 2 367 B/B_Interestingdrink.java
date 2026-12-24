@@ -27,7 +27,7 @@ public class B_Interestingdrink {
                     low = mid + 1 ;
                 }
             }
-            int upperbound = low;
+            int upperbound = low +1 ;
             System.out.println(upperbound); 
         }
     }
