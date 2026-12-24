@@ -19,7 +19,7 @@ public class B_Interestingdrink {
             while (low<high) 
             {
                 int mid = low +(high -low)/2;
-                if(arr[mid]>x)
+                if(arr[mid]>=x)
                 {
                     high = mid;
                 }else 
