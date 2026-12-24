@@ -13,25 +13,12 @@ public class B_Worms271 {
         int M = sc.nextInt();
         for(int j =0;j<M;j++){
             int x = sc.nextInt();
-            // LOWER BOUND
+            // UPPER BOUND
             int low =0;
             int high = arr.length;
             while (low<high) {
                 int mid = low + (high-low)/2;
                 if(arr[mid]>=x){
-                    high = mid;
-                }else{
-                    low = mid+1;
-                }
-            }
-            int lowerbound = low +1 ;
-
-            // UPPER BOUND
-            low =0;
-            high = arr.length;
-            while (low<high) {
-                int mid = low + (high-low)/2;
-                if(arr[mid]>x){
                     high = mid;
                 }else{
                     low = mid+1;
