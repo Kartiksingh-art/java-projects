@@ -9,6 +9,7 @@ public class B_Interestingdrink {
         for(int i =0; i<N;i++){
             arr[i] = sc.nextInt();
         }
+        Arrays.sort(arr);
         int M = sc.nextInt();
         for(int j=0;j<M;j++)
         {
@@ -20,10 +21,10 @@ public class B_Interestingdrink {
                 int mid = low +(high -low)/2;
                 if(arr[mid]>x)
                 {
-                    high = mid;
+                    high = mid +1 ;
                 }else 
                 {
-                    low = mid + 1;
+                    low = mid ;
                 }
             }
             int upperbound = low;
