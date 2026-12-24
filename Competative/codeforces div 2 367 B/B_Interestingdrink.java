@@ -18,7 +18,7 @@ public class B_Interestingdrink {
             int high = arr.length;
             while (low<high) 
             {
-                int mid = low +(high +low)/2;
+                int mid = low +(high -low)/2;
                 if(arr[mid]>x)
                 {
                     high = mid;
