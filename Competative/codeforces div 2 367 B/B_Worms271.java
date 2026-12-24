@@ -13,32 +13,33 @@ public class B_Worms271 {
         int M = sc.nextInt();
         for(int j =0;j<M;j++){
             int x = sc.nextInt();
-            int low = 0;
+            // LOWER BOUND
+            int low =0;
             int high = arr.length;
             while (low<high) {
-                int mid = low + (high - low)/2;
-                if(arr[mid]>x){
+                int mid = low + (high-low)/2;
+                if(arr[mid]>=x){
                     high = mid;
                 }else{
-                    low = mid +1;
+                    low = mid+1;
                 }
-                
             }
-            int upperbound = low ;
+            int lowerbound = low;
 
+            // UPPER BOUND
             low =0;
             high = arr.length;
             while (low<high) {
                 int mid = low + (high-low)/2;
-                if(arr[mid]>=x){
-                high = mid;
-            }else{
-                low = mid+1;
+                if(arr[mid]>x){
+                    high = mid;
+                }else{
+                    low = mid+1;
+                }
             }
-            }
-            int lowerbound = low;
+            int upperbound = low;
             int sum = upperbound - lowerbound;
             System.out.println(sum);
-        }
     }
+}
 }
