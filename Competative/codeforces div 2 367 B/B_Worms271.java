@@ -24,7 +24,7 @@ public class B_Worms271 {
                 }
                 
             }
-            int upperbound = low;
+            int upperbound = low +1 ;
             System.out.println(upperbound);
         }
     }
