@@ -10,6 +10,11 @@ public class B_Worms271 {
             arr[i] = sc.nextInt();
         }
         Arrays.sort(arr);
+        int B = arr.length;
+        int [] ss = new int[B];
+        for(int d =0;d<B;d++){
+            ss[d] = ss[d] + arr[d];
+        }
         int M = sc.nextInt();
         for(int j =0;j<M;j++){
             int x = sc.nextInt();
@@ -18,14 +23,14 @@ public class B_Worms271 {
             int high = arr.length;
             while (low<high) {
                 int mid = low + (high-low)/2;
-                if(arr[mid]>=x){
+                if(ss[mid]>=x){
                     high = mid;
                 }else{
                     low = mid+1;
                 }
             }
-            int upperbound = low;
-            System.out.println(upperbound);
+            int lowerbound = low;
+            System.out.println(lowerbound);
     }
 }
 }
