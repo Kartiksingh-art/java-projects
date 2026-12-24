@@ -1,3 +1,4 @@
+import java.util.Arrays;
 import java.util.Scanner;
 
 public class B_Interestingdrink {
@@ -8,6 +9,11 @@ public class B_Interestingdrink {
         int[] arr = new int[N];
         for(int i =0; i<N;i++){
             arr[i] = sc.nextInt();
+        }
+        Arrays.sort(arr);
+        for(int j=0;j<M;j++){
+            int x = sc.nextInt();
+            
         }
     }
     
