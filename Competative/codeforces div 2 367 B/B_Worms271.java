@@ -25,6 +25,7 @@ public class B_Worms271 {
                 }
             }
             int lowerbound = low;
+            System.out.println(lowerbound);
 
             // UPPER BOUND
             low =0;
