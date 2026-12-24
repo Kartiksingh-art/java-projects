@@ -24,8 +24,7 @@ public class B_Worms271 {
                     low = mid+1;
                 }
             }
-            int lowerbound = low;
-            System.out.println(lowerbound);
+            int lowerbound = low +1 ;
 
             // UPPER BOUND
             low =0;
