@@ -9,7 +9,6 @@ public class B_Interestingdrink {
         for(int i =0; i<N;i++){
             arr[i] = sc.nextInt();
         }
-        Arrays.sort(arr);
         int M = sc.nextInt();
         for(int j=0;j<M;j++)
         {
