@@ -30,7 +30,7 @@ public class B_Worms271 {
             high = arr.length;
             while (low<high) {
                 int mid = low + (high-low)/2;
-                if(arr[mid]>=M){
+                if(arr[mid]>=x){
                 high = mid;
             }else{
                 low = mid+1;
