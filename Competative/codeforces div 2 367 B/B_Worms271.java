@@ -13,9 +13,7 @@ public class B_Worms271 {
         int B = arr.length;
         int [] ss = new int[B];
         for(int d =0;d<B;d++){
-            for(int f =1;f<B;f++){
-                ss[d] = arr[d] + arr[f -1];
-            }
+                ss[d] = arr[d] + arr[d -1];
         }
         int M = sc.nextInt();
         for(int j =0;j<M;j++){
