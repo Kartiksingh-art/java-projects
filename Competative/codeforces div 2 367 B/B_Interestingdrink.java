@@ -11,10 +11,10 @@ public class B_Interestingdrink {
             arr[i] = sc.nextInt();
         }
         Arrays.sort(arr);
-        for(int j=0;j<M;j++){
+        for(int j=0;j<=M;j++){
             int x = sc.nextInt();
             int low = 0;
-            int high = arr.length -1 ;
+            int high = arr.length;
             while (low<high) {
                 int mid = low +(high +low)/2;
                 if(arr[mid]>x){
