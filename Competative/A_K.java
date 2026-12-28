@@ -18,7 +18,6 @@ public class A_K {
         }
             int upperbound = low;
             System.out.println(upperbound);
-
         }
 
 
