@@ -13,11 +13,11 @@ public class A_K {
                 if(arr[mid]>high){
                     high = mid;
                 }else{
-                low = mid+1;
-            }
+                    low = mid+1;
+                }
         }
-        int upperbound = low;
-        int sum = lowerbound - upperbound;
+            int upperbound = low;
+        i   nt sum = lowerbound - upperbound;
         System.out.println(sum);
 
         }
