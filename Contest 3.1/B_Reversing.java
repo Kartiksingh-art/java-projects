@@ -7,7 +7,9 @@ public class B_Reversing {
         int[] arr = new int[N];
         for(int i = 0;i<N;i++){
             arr[i] = sc.nextInt();
-            for(int j =0; j<N;j++)
+            for(int j =0; j<N;j++){
+                if(arrj)
+            }
         }
     }
 }
