@@ -29,7 +29,7 @@ public class A_K {
                     low = mid +1;
                 }       
             }
-            int lowerbound = low +1 ;
+            int lowerbound = low  ;
             System.out.println(lowerbound);
         }
         }
