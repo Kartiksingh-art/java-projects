@@ -1,4 +1,14 @@
 {
   "files.autoSave": "afterDelay",
-  "files.autoSaveDelay": 1000
+  "files.autoSaveDelay": 1000,
+  "java.project.sourcePaths": [
+    "sheet3",
+    "sheet2",
+    "sheet0",
+    "Sheet4",
+    "Sheet1",
+    "Contest 1",
+    "Competative",
+    "Contest 3.1"
+  ]
 }
