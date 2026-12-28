@@ -8,7 +8,7 @@ public class A_Square_and_rectangle {
             int x = sc.nextInt();
             int y = sc.nextInt();
             if(x==y){
-                Sys
+                System.out.println("Square");
             }
         }
     }
