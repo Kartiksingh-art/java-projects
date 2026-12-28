@@ -2,6 +2,7 @@ import java.util.Scanner;
 
 public class B_Reversing {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(null)
+        Scanner sc = new Scanner(System.in);
+        
     }
 }
