@@ -4,6 +4,7 @@ public class A_K {
         Scanner sc = new Scanner(System.in); 
         int n = sc.nextInt();
         int k = sc.nextInt();
+        
 
         }
 
