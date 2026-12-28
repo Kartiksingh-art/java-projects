@@ -10,7 +10,7 @@ public class A_K {
             int high= n ;
             while (low<high) {
                 int mid = low + (high-low)/2;
-                if(n%k>0){
+                if(n%k>mid){
                     high = mid;
                 }else{
                     low = mid+1;
