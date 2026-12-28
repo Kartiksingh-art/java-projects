@@ -18,6 +18,20 @@ public class A_K {
         }
             int upperbound = low;
             System.out.println(upperbound);
+
+             low = 0;
+            int high = arr.length;
+            while (low<high) {
+                int mid = low + (high - low)/2;
+                if(arr[mid]>=x){
+                    high = mid;
+                }else{
+                    low = mid +1;
+                }       
+            }
+            int lowerbound = low +1 ;
+            System.out.println(lowerbound);
+        }
         }
 
 
