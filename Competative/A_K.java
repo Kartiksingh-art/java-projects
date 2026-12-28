@@ -23,7 +23,7 @@ public class A_K {
             high = n;
             while (low<high) {
                 int mid = low + (high - low)/2;
-                if(arr[mid]>=x){
+                if(n>=x){
                     high = mid;
                 }else{
                     low = mid +1;
