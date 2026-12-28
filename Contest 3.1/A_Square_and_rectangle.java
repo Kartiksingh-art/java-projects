@@ -7,7 +7,9 @@ public class A_Square_and_rectangle {
         for(int i =0;i<M;i++){
             int x = sc.nextInt();
             int y = sc.nextInt();
-            if(x==)
+            if(x==y){
+                Sys
+            }
         }
     }
 }
