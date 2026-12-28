@@ -11,8 +11,8 @@ public class A_K {
             while (low<high) {
                 int mid = low + (high-low)/2;
                 if(arr[mid]>high){
-                high = mid;
-            }else{
+                    high = mid;
+                }else{
                 low = mid+1;
             }
         }
