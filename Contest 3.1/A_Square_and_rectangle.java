@@ -9,6 +9,8 @@ public class A_Square_and_rectangle {
             int y = sc.nextInt();
             if(x==y){
                 System.out.println("Square");
+            }else {
+                
             }
         }
     }
