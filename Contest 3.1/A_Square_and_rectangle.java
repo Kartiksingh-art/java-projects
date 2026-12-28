@@ -4,6 +4,8 @@ public class A_Square_and_rectangle {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int M = sc.nextInt();
-        for(int i =0;i<M;i)
+        for(int i =0;i<M;i++){
+            
+        }
     }
 }
