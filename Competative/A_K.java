@@ -19,7 +19,7 @@ public class A_K {
             int upperbound = low;
             System.out.println(upperbound);
 
-             low = 0;
+            low = 0;
             high = n;
             while (low<high) {
                 int mid = low + (high - low)/2;
