@@ -6,7 +6,8 @@ public class A_Square_and_rectangle {
         int M = sc.nextInt();
         for(int i =0;i<M;i++){
             int x = sc.nextInt();
-            int 
+            int y = sc.nextInt();
+            if()
         }
     }
 }
