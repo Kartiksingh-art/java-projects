@@ -13,6 +13,7 @@ cd "$REPO" || exit 1
 
 push_to_origin() {
   local branch
+  local push_output
 
   branch="$(git symbolic-ref --quiet --short HEAD)" || {
     printf '%s Cannot auto-sync while HEAD is detached\n' "$(date)" >&2
@@ -20,8 +21,16 @@ push_to_origin() {
   }
 
   while true; do
-    if git push origin "HEAD:$branch"; then
+    if push_output="$(git push origin "HEAD:$branch" 2>&1)"; then
+      printf '%s\n' "$push_output"
       return 0
+    fi
+
+    printf '%s %s\n' "$(date)" "$push_output" >&2
+    if printf '%s\n' "$push_output" |
+      grep -Eiq 'HTTP 403|Permission to .* denied|Authentication failed|could not read Username|Repository not found'; then
+      printf '%s GitHub rejected the push; authenticate with an account that has write access to origin\n' "$(date)" >&2
+      return 1
     fi
 
     printf '%s Push failed; fetching and rebasing before retry\n' "$(date)" >&2
