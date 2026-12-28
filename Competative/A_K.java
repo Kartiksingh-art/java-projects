@@ -6,7 +6,7 @@ public class A_K {
         for(int i =0;i<t;i++){
             int n = sc.nextInt();
             int k = sc.nextInt();
-            int lows =low;
+            int lows =0;
             int high= k ;
             while (low<high) {
                 int mid = low + (high-low)/2;
