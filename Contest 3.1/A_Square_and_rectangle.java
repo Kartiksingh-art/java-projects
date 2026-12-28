@@ -3,6 +3,7 @@ import java.util.Scanner;
 public class A_Square_and_rectangle {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        int 
+        int M = sc.nextInt();
+        
     }
 }
