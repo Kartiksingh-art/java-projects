@@ -6,7 +6,6 @@ public class B_Reversing {
         int N = sc.nextInt();
         int[] arr = new int[N];
         for(int i = 0;i<N;i++){
-            int[i]
-        }
+            arr[i]        }
     }
 }
