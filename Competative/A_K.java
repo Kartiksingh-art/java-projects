@@ -17,8 +17,8 @@ public class A_K {
                 }
         }
             int upperbound = low;
-        i   nt sum = lowerbound - upperbound;
-        System.out.println(sum);
+            int sum = lowerbound - upperbound;
+            System.out.println(sum);
 
         }
 
