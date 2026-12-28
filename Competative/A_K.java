@@ -6,8 +6,8 @@ public class A_K {
         for(int i =0;i<t;i++){
             int n = sc.nextInt();
             int k = sc.nextInt();
-            lows =low;
-            highs= high ;
+            int lows =low;
+            int highs= high ;
             while (low<high) {
                 int mid = low + (high-low)/2;
                 if(arr[mid]>high){
