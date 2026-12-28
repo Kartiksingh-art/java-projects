@@ -20,7 +20,7 @@ public class A_K {
             System.out.println(upperbound);
 
              low = 0;
-            int high = arr.length;
+            high = n;
             while (low<high) {
                 int mid = low + (high - low)/2;
                 if(arr[mid]>=x){
