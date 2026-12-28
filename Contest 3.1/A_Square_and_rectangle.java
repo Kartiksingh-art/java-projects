@@ -10,7 +10,7 @@ public class A_Square_and_rectangle {
             if(x==y){
                 System.out.println("Square");
             }else {
-                
+                System.out.println();
             }
         }
     }
