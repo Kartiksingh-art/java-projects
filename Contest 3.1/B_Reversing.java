@@ -10,7 +10,7 @@ public class B_Reversing {
             for(int j =0; j<N;j++){
                 if(arr[j]==0){
                     for(int x = 0;x<arr[j];x++){
-                        arr[x]
+                        System.out.println();
                     }
                 }
             }
