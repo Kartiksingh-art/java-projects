@@ -7,7 +7,7 @@ public class A_K_divisible_Sum {
         int m = sc.nextInt();
         for(int i = 0 ; i< m ; i++){
            int n = sc.nextInt();
-           int 
+           int K = sc.nextInt()
        }
     }
     }
