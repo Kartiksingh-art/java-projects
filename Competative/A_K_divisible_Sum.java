@@ -22,5 +22,5 @@ public class A_K_divisible_Sum {
     }
 }
 
-    }
+    
 }
