@@ -12,19 +12,7 @@ public class B_Reversing {
             arr[i] = sc.nextInt();
         }
 
-        int lastZero = -1;
-
-        for (int i = 0; i < N; i++) {
-            if (arr[i] == 0) {
-                lastZero = i;
-            }
-        }
-
-        for (int i = lastZero; i >= 0; i--) {
-            System.out.print(arr[i] + " ");
-        }
-
-        for (int i = lastZero + 1; i < N; i++) {
+        for (int i = N - 1; i >= 0; i--) {
             System.out.print(arr[i] + " ");
         }
     }
