@@ -8,9 +8,10 @@ public class A_K_divisible_Sum {
         for(int i = 0 ; i< m ; i++){
            int n = sc.nextInt();
            int K = sc.nextInt();
-           for(int j=0;j<k;j++){
+           for(int j=0;j<K;j++){
             int mid = j*n;
-            
+            if
+
            }
        }
     }
