@@ -2,8 +2,6 @@ import java.util.Arrays;
 import java.util.Scanner;
 
 public class A_K_divisible_Sum {
-     ```java
-import java.util.Scanner;
 
 public class A_K_divisible_Sum {
     public static void main(String[] args) {
