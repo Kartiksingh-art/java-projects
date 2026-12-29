@@ -10,7 +10,7 @@ public class A_K_divisible_Sum {
            int K = sc.nextInt();
            for(int j=0;j<K;j++){
             int mid = j*n;
-            if(mid)
+            if(mid%k==0)
 
            }
        }
