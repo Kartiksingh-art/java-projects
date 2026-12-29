@@ -11,7 +11,7 @@ public class A_K_divisible_Sum {
            for(int j=0;j<K;j++){
             int mid = j*n;
             if(mid%K==0){
-                System.out.println();
+                System.out.println(j);
             }
 
            }
