@@ -5,7 +5,7 @@ public class F_FrontEnd {
         Scanner sc = new Scanner(System.in);
         int m = sc.nextInt();
         for(int i = 0;i<m;i++){
-            
+            x = 
         }
     }
     
