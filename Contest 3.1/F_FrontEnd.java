@@ -13,8 +13,8 @@ public class F_FrontEnd {
                 System.out.print(arr[i] + " ");
                 i++;
 
-    if (i <= j) {
-        System.out.print(arr[j] + " ");
+                if (i <= j) {
+                    System.out.print(arr[j] + " ");
         j--;
     }
 }
