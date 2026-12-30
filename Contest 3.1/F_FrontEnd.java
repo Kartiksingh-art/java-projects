@@ -10,7 +10,7 @@ public class F_FrontEnd {
             int j = n - 1;
 
             while (i <= j) {
-    System.out.print(arr[i] + " ");
+                System.out.print(arr[i] + " ");
     i++;
 
     if (i <= j) {
