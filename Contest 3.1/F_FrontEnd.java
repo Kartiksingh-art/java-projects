@@ -8,7 +8,7 @@ public class F_FrontEnd {
         for(int i = 0;i<m;i++){
             arr[i] = sc.nextInt();
             int s = 0;
-            int j = n - 1;
+            int j = arr - 1;
 
             while (s <= j) {
                 System.out.print(arr[s] + " ");
