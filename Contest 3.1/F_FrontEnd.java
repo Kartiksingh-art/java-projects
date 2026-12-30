@@ -11,8 +11,8 @@ public class F_FrontEnd {
             int j = n - 1;
 
             while (s <= j) {
-                System.out.print(arr[i] + " ");
-                i++;
+                System.out.print(arr[s] + " ");
+                s++;
 
                 if (s <= j) {
                     System.out.print(arr[j] + " ");
