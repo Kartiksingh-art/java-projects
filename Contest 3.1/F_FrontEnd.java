@@ -6,7 +6,7 @@ public class F_FrontEnd {
         int m = sc.nextInt();
         int[] arr = new int[m]
         for(int i = 0;i<m;i++){
-            int arr[i] = sc.nextInt();
+            arr[i] = sc.nextInt();
             int s = 0;
             int j = n - 1;
 
