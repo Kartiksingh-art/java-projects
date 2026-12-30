@@ -6,7 +6,18 @@ public class F_FrontEnd {
         int m = sc.nextInt();
         for(int i = 0;i<m;i++){
             int x = sc.nextInt();
-            
+            int i = 0;
+int j = n - 1;
+
+while (i <= j) {
+    System.out.print(arr[i] + " ");
+    i++;
+
+    if (i <= j) {
+        System.out.print(arr[j] + " ");
+        j--;
+    }
+}
         }
     }
     
