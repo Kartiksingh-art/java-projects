@@ -14,7 +14,7 @@ public class F_FrontEnd {
                 System.out.print(arr[i] + " ");
                 i++;
 
-                if (i <= j) {
+                if (s <= j) {
                     System.out.print(arr[j] + " ");
                     j--;
                  }
