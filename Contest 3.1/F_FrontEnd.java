@@ -5,7 +5,7 @@ public class F_FrontEnd {
         Scanner sc = new Scanner(System.in);
         int m = sc.nextInt();
         for(int i = 0;i<m;i++){
-            int x = sc.nextInt();
+            int arr[i] = sc.nextInt();
             int s = 0;
             int j = n - 1;
 
